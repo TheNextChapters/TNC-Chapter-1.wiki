@@ -1,1 +1,1 @@
-![](https://media.discordapp.net/attachments/1352370925160632330/1361791157314781245/BD6EFBC0-A4C8-4DDD-85A0-F34A35F1DE0D.jpg?ex=68089c18&is=68074a98&hm=f5c3e73eaceb865f3ae50853e3509685efc4fc4887f03d09b70b13bc67572a24&=&format=webp&width=800&height=500)
+![](https://media.discordapp.net/attachments/1355202920324272209/1364382003985780766/image.png?ex=68097742&is=680825c2&hm=2cfde538b6e3609d654c0fdf1dc79e0362577f48c6befa7059e69527b635af43&=&format=webp&quality=lossless)
